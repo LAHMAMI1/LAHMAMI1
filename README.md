@@ -1,6 +1,6 @@
 # Hi, I'm Oussama 👋
 
-**Software Engineer @ NIXINN · Full-Stack & Backend · Mantova, Italy**
+**Software Engineer @ NIXINN · Full-Stack & Backend · Carpi, Italy**
 
 I build backend services and full-stack web apps with Node.js and TypeScript, and I'm now writing Python automation at work.
 I trained at [1337 Coding School](https://1337.ma) (42 Network), where every project is peer-reviewed, with no lectures.
@@ -9,7 +9,7 @@ I trained at [1337 Coding School](https://1337.ma) (42 Network), where every pro
 
 ## 💼 Now
 
-**Software Engineer (internship) at [NIXINN](https://www.linkedin.com/company/nixinn/)**
+**Software Engineer at [NIXINN](https://www.linkedin.com/company/nixinn/)**
 
 **Laurea Magistrale in Computer Science**, Università degli Studi di Parma (2026 – present)
 
